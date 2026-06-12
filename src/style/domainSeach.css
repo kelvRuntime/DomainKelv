@@ -1,0 +1,139 @@
+/* Configuração Global de Cores e Variáveis Modernas */
+:root {
+  --primary: #2563eb; /* Azul moderno e limpo */
+  --primary-hover: #1d4ed8; /* Azul mais escuro para o hover */
+  --bg-gradient: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --border-color: #cbd5e1;
+  --success: #10b981; /* Verde esmeralda moderno */
+  --error: #ef4444; /* Vermelho moderno */
+}
+
+/* Container Centralizador */
+.search-container {
+  width: 100%;
+  max-width: 600px; /* Aumentado para dar mais presença na tela */
+  margin: 60px auto;
+  padding: 30px;
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  display: flex;
+  flex-direction: column;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow:
+    0 10px 25px -5px rgba(0, 0, 0, 0.05),
+    0 8px 10px -6px rgba(0, 0, 0, 0.05);
+}
+
+/* Ajuste essencial no Form para os elementos respeitarem a largura */
+.search-container form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 12px; /* Espaçamento moderno entre input e botão */
+}
+
+/* O Campo de Input */
+.domain-input {
+  width: 100%;
+  padding: 14px 18px;
+  font-size: 16px;
+  color: var(--text-main);
+  background-color: #f8fafc;
+  border: 2px solid var(--border-color); /* Borda levemente mais grossa para foco */
+  border-radius: 12px;
+  outline: none;
+  transition: all 0.2s ease-in-out;
+  box-sizing: border-box; /* Garante que o padding não quebre a largura */
+}
+
+/* Efeito Lindo de Foco no Input */
+.domain-input:focus {
+  border-color: var(--primary);
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(37, 99, 213, 0.15);
+}
+
+/* Botão de Pesquisa */
+.search-button {
+  width: 100%; /* Ocupando 100% fica mais harmônico em telas menores */
+  padding: 14px;
+  background-color: var(--primary);
+  color: #ffffff;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 600; /* Texto ligeiramente mais grosso */
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+  box-shadow: 0 4px 6px -1px rgba(37, 99, 213, 0.2);
+}
+
+/* Hover e Estados do Botão */
+.search-button:not(:disabled):hover {
+  background-color: var(--primary-hover);
+  transform: translateY(-1px); /* Sutil efeito de levante */
+}
+
+.search-button:not(:disabled):active {
+  transform: translateY(1px);
+}
+
+.search-button:disabled {
+  background-color: #cbd5e1;
+  color: #94a3b8;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+/* Caixa de Resultados */
+.result-box {
+  width: 100%;
+  padding: 20px;
+  margin-top: 24px;
+  background-color: #f8fafc;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  box-sizing: border-box;
+  animation: fadeIn 0.3s ease-in-out; /* Efeito suave ao aparecer */
+}
+
+.result-box h3 {
+  margin: 0 0 8px 0;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+}
+
+.result-box p {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* Cores de Status */
+.success {
+  color: var(--success);
+}
+
+.error {
+  color: var(--error);
+}
+
+/* Animação de Surgimento */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
